@@ -2,6 +2,8 @@
 
 Last aligned with the implementation: November 1, 2026.
 
+Claude Desktop setup and the completed graduate project report were added December 1, 2026. The report retains its dated implementation/test evidence and includes the Claude connection guide in Appendix E.
+
 Alpaca supplies market-data snapshots by default using saved API keys. Yahoo Finance supplies Stock News and remains an optional demo quote adapter. The October Yahoo-default experiment is historical. MCP tools and endpoint names remain unchanged.
 
 ## Current Guides
@@ -9,6 +11,9 @@ Alpaca supplies market-data snapshots by default using saved API keys. Yahoo Fin
 | Material | Use |
 |---|---|
 | [Main README](../README.md) | Install, start, and use the local app and CLI |
+| [Claude Desktop Setup](claude_desktop_setup.md) | Local MCP bridge, all five endpoints, sample configuration, authentication, and troubleshooting |
+| [Graduate Project Report PDF](reports/Trading_Journal_MCP_Graduate_Project_Report.pdf) | Completed report with detailed workflows, evaluation, and Claude endpoint appendix |
+| [Graduate Project Report Word](reports/Trading_Journal_MCP_Graduate_Project_Report.docx) | Editable version of the same report |
 | [Market Data Workflow](market_data_workflow.md) | Alpaca setup, request diagram, source timestamps, errors, code map, provider switching |
 | [Application Requirements](application_requirements.md) | Current demo requirements and future product goals |
 | [Architecture Plan](architecture_plan.md) | Web/CLI MCP paths, services, provider adapters, and storage |

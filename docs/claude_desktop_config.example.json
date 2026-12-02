@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "trading-journal": {
+      "command": "/usr/local/bin/npx",
+      "args": ["-y", "mcp-remote@latest", "http://127.0.0.1:8000/mcp/", "--allow-http", "--transport", "http-only"],
+      "env": {"PATH": "/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin"}
+    },
+    "trading-market": {
+      "command": "/usr/local/bin/npx",
+      "args": ["-y", "mcp-remote@latest", "http://127.0.0.1:8000/market-data-mcp/", "--allow-http", "--transport", "http-only"],
+      "env": {"PATH": "/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin"}
+    },
+    "trading-news": {
+      "command": "/usr/local/bin/npx",
+      "args": ["-y", "mcp-remote@latest", "http://127.0.0.1:8000/news-mcp/", "--allow-http", "--transport", "http-only"],
+      "env": {"PATH": "/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin"}
+    },
+    "trading-broker": {
+      "command": "/usr/local/bin/npx",
+      "args": ["-y", "mcp-remote@latest", "http://127.0.0.1:8000/broker-mcp/", "--allow-http", "--transport", "http-only"],
+      "env": {"PATH": "/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin"}
+    },
+    "trading-preview": {
+      "command": "/usr/local/bin/npx",
+      "args": ["-y", "mcp-remote@latest", "http://127.0.0.1:8000/trading-mcp/", "--allow-http", "--transport", "http-only"],
+      "env": {"PATH": "/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin"}
+    }
+  }
+}

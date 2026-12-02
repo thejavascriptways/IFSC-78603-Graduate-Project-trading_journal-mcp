@@ -531,6 +531,10 @@ The [documentation index](docs/README.md) identifies current guides, demo materi
 
 The project roadmap and supporting material are documented in:
 
+- [Completed Graduate Project Report - PDF](docs/reports/Trading_Journal_MCP_Graduate_Project_Report.pdf)
+- [Completed Graduate Project Report - Word](docs/reports/Trading_Journal_MCP_Graduate_Project_Report.docx)
+- [Claude Desktop MCP Setup](docs/claude_desktop_setup.md)
+- [Claude Desktop Example Configuration](docs/claude_desktop_config.example.json)
 - [Accepted Revised Final Proposal - PDF](docs/proposal/Trading_Journal_MCP_Proposal_Revised.pdf)
 - [Accepted Revised Final Proposal - Word](docs/proposal/Trading_Journal_MCP_Proposal_Revised.docx)
 - [Application Requirements](docs/application_requirements.md)
